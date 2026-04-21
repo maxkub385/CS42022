@@ -1,0 +1,17 @@
+{
+  "predictors": [
+    { "type": "always_taken" },
+    { "type": "two_bit", "table_size": 512 },
+    { "type": "two_bit", "table_size": 1024 },
+    { "type": "two_bit", "table_size": 2048 },
+    { "type": "two_bit", "table_size": 4096 },
+    { "type": "gshare", "table_size": 512 },
+    { "type": "gshare", "table_size": 1024 },
+    { "type": "gshare", "table_size": 2048 },
+    { "type": "gshare", "table_size": 4096 },
+    { "type": "agbias", "table_size": 512, "threshold": 0.95 },
+    { "type": "agbias", "table_size": 1024, "threshold": 0.95 },
+    { "type": "agbias", "table_size": 2048, "threshold": 0.95 },
+    { "type": "agbias", "table_size": 4096, "threshold": 0.95 }
+  ]
+}
