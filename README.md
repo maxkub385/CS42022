@@ -14,6 +14,3 @@
 
 ## Generate plots
     python plot.py
-
-## Dependencies
-    - json.hpp (included)
